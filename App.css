@@ -1,0 +1,168 @@
+.App {
+  text-align: left;
+  background: linear-gradient(135deg, #f0f4f8, #c2e9fb);
+  min-height: 100vh;
+}
+
+/* Header */
+.App-header {
+  background-color: #1e3c72;
+  background-image: linear-gradient(135deg, #2a5298, #1e3c72);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-left: 60px;
+  font-size: calc(12px + 2vmin);
+  color: #f9f9f9;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  letter-spacing: 1px;
+}
+
+/* Links */
+.App-link {
+  color: #ffcc00;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+.App-link:hover {
+  color: #ffffff;
+}
+
+/* Logo Spin */
+@keyframes App-logo-spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+
+/* General Layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #2d2f3a;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar .logo {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar nav a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.sidebar nav a:hover {
+  color: #fff;
+  padding-left: 8px;
+}
+
+/* Main Area */
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+/* Pages */
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1,
+.page-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.page-header p {
+  color: #777;
+  font-size: 1rem;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #667eea;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+/* Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #667eea;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Content Box */
+.content-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
